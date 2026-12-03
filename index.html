@@ -222,6 +222,7 @@
       font-size: 0.88rem;
       color: var(--text-muted);
       font-weight: 500;
+      flex-wrap: wrap;
     }
 
     .hero-card {
@@ -326,4 +327,1219 @@
 
     th, td {
       padding: 18px 22px;
-      border-bottom
+      border-bottom: 1px solid var(--border);
+      font-size: 0.95rem;
+    }
+
+    th {
+      background: var(--bg-cream-dark);
+      font-weight: 700;
+    }
+
+    .highlight-col {
+      background: var(--lime-soft);
+      font-weight: 700;
+    }
+
+    /* PRECIOS (PAY-PER-ACCESS) */
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 28px;
+      max-width: 880px;
+      margin: 0 auto;
+    }
+
+    .price-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 36px;
+      position: relative;
+    }
+
+    .price-card.featured {
+      border: 2.5px solid var(--lime);
+      box-shadow: 0 16px 40px rgba(155, 197, 61, 0.18);
+    }
+
+    .popular-tag {
+      position: absolute;
+      top: -14px;
+      right: 24px;
+      background: var(--lime);
+      color: var(--text-black);
+      padding: 4px 14px;
+      border-radius: 50px;
+      font-size: 0.8rem;
+      font-weight: 800;
+    }
+
+    .price-amount {
+      font-size: 2.6rem;
+      font-weight: 800;
+      margin: 16px 0 6px;
+    }
+
+    .price-amount span {
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+
+    .feature-list {
+      list-style: none;
+      margin: 24px 0 30px;
+    }
+
+    .feature-list li {
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.95rem;
+    }
+
+    /* ==========================================================
+       WEB APP / DASHBOARD FUNCIONAL
+       ========================================================== */
+    #app-dashboard {
+      display: none;
+      min-height: calc(100vh - 80px);
+      padding: 32px 0 80px;
+    }
+
+    .dashboard-layout {
+      display: grid;
+      grid-template-columns: 260px 1fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    .sidebar {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      position: sticky;
+      top: 96px;
+    }
+
+    .user-status-pill {
+      background: var(--bg-cream);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+      margin-bottom: 20px;
+    }
+
+    .tab-btn {
+      width: 100%;
+      text-align: left;
+      padding: 13px 16px;
+      border-radius: 12px;
+      background: transparent;
+      color: var(--text-black);
+      font-size: 0.95rem;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .tab-btn:hover {
+      background: var(--bg-cream);
+    }
+
+    .tab-btn.active {
+      background: var(--lime);
+      font-weight: 700;
+    }
+
+    .module-panel {
+      display: none;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 32px;
+      box-shadow: var(--shadow);
+    }
+
+    .module-panel.active {
+      display: block;
+    }
+
+    /* Módulo 1: CV Builder */
+    .cv-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+      margin-top: 20px;
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.88rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .form-group input, .form-group textarea, .form-group select {
+      width: 100%;
+      padding: 11px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg-cream);
+      font-size: 0.94rem;
+    }
+
+    .cv-preview-paper {
+      background: #FFFFFF;
+      border: 1px solid #D4D4D4;
+      padding: 28px;
+      border-radius: 8px;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.05);
+      font-size: 0.88rem;
+    }
+
+    .ats-meter {
+      background: var(--bg-cream);
+      border-radius: 12px;
+      padding: 14px 18px;
+      margin-bottom: 18px;
+      border: 1px solid var(--border);
+    }
+
+    .progress-bar {
+      height: 10px;
+      background: #E2DAC9;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-top: 8px;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: var(--lime);
+      width: 72%;
+      transition: width 0.3s ease;
+    }
+
+    /* Módulo 2: Expediente Digital */
+    .folders-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin: 20px 0;
+    }
+
+    .folder-card {
+      border: 1.5px solid var(--border);
+      background: var(--bg-cream);
+      border-radius: 14px;
+      padding: 18px;
+      cursor: pointer;
+    }
+
+    .folder-card.selected {
+      border-color: var(--lime);
+      background: var(--lime-soft);
+    }
+
+    .dropzone {
+      border: 2px dashed #B5AC99;
+      border-radius: 14px;
+      padding: 28px;
+      text-align: center;
+      background: var(--bg-cream);
+      margin-bottom: 20px;
+    }
+
+    .file-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 16px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      margin-bottom: 8px;
+    }
+
+    /* Módulo 3: Simulador IA */
+    .sim-screen {
+      background: #141414;
+      color: #FFFFFF;
+      border-radius: 18px;
+      padding: 24px;
+      margin-top: 20px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .video-box {
+      background: #222222;
+      border-radius: 14px;
+      height: 250px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+      border: 1px solid #333;
+    }
+
+    video#webcam {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .ai-question-box {
+      background: #1F1F1F;
+      border-left: 4px solid var(--lime);
+      padding: 18px;
+      border-radius: 10px;
+      margin-bottom: 14px;
+    }
+
+    /* ==========================================================
+       WIDGETS FLOTANTES DE CHAT Y WHATSAPP
+       ========================================================== */
+    .floating-widgets {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 12px;
+      z-index: 999;
+    }
+
+    .chat-box-widget {
+      display: none;
+      width: 320px;
+      background: var(--bg-card);
+      border: 1.5px solid var(--text-black);
+      border-radius: 18px;
+      box-shadow: 0 16px 40px rgba(0,0,0,0.2);
+      overflow: hidden;
+    }
+
+    .chat-header {
+      background: var(--text-black);
+      color: #FFFFFF;
+      padding: 14px 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-weight: 700;
+      font-size: 0.92rem;
+    }
+
+    .chat-messages {
+      padding: 14px;
+      height: 210px;
+      overflow-y: auto;
+      background: var(--bg-cream);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 0.85rem;
+    }
+
+    .msg-bot {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      border-radius: 12px 12px 12px 2px;
+      align-self: flex-start;
+      max-width: 85%;
+    }
+
+    .msg-user {
+      background: var(--lime);
+      color: var(--text-black);
+      font-weight: 600;
+      padding: 10px 12px;
+      border-radius: 12px 12px 2px 12px;
+      align-self: flex-end;
+      max-width: 85%;
+    }
+
+    .chat-input-area {
+      display: flex;
+      border-top: 1px solid var(--border);
+      background: #FFFFFF;
+    }
+
+    .chat-input-area input {
+      flex: 1;
+      border: none;
+      padding: 10px 12px;
+      font-size: 0.85rem;
+      outline: none;
+    }
+
+    .float-btn-row {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .chat-toggle-btn {
+      background: var(--text-black);
+      color: #FFFFFF;
+      padding: 13px 18px;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .whatsapp-float {
+      background: #25D366;
+      color: #FFFFFF;
+      padding: 13px 18px;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      box-shadow: 0 8px 24px rgba(37, 211, 102, 0.35);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .whatsapp-float:hover, .chat-toggle-btn:hover {
+      transform: scale(1.04);
+    }
+
+    /* ==========================================================
+       FOOTER / BANNER INFERIOR COMPLETO
+       ========================================================== */
+    footer {
+      background: var(--text-black);
+      color: #D4D4D4;
+      padding: 64px 0 32px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1.2fr 1fr 1fr;
+      gap: 32px;
+      padding-bottom: 40px;
+      border-bottom: 1px solid #2E2E2E;
+    }
+
+    .footer-title {
+      color: #FFFFFF;
+      font-weight: 700;
+      font-size: 1rem;
+      margin-bottom: 14px;
+      display: block;
+    }
+
+    .footer-list {
+      list-style: none;
+      font-size: 0.88rem;
+      line-height: 2.1;
+    }
+
+    .footer-list a:hover {
+      color: var(--lime);
+      text-decoration: underline;
+    }
+
+    .payment-badges-strip {
+      padding: 24px 0;
+      border-bottom: 1px solid #2E2E2E;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .payment-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .pay-pill {
+      background: #222222;
+      border: 1px solid #3A3A3A;
+      color: #FFFFFF;
+      padding: 6px 14px;
+      border-radius: 8px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* MODALES (PAGO Y ASPECTOS LEGALES) */
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.6);
+      z-index: 1000;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .modal-box {
+      background: var(--bg-card);
+      border-radius: 20px;
+      padding: 32px;
+      max-width: 500px;
+      width: 100%;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+      max-height: 90vh;
+      overflow-y: auto;
+    }
+
+    .payment-methods-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin: 14px 0 18px;
+    }
+
+    .pm-option {
+      border: 1.5px solid var(--border);
+      background: var(--bg-cream);
+      border-radius: 12px;
+      padding: 12px;
+      text-align: left;
+      font-size: 0.86rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .pm-option.selected {
+      border-color: var(--lime);
+      background: var(--lime-soft);
+    }
+
+    .pm-details-box {
+      background: var(--bg-cream);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      margin-bottom: 18px;
+      font-size: 0.88rem;
+    }
+
+    @media (max-width: 960px) {
+      .hero-grid, .pillars-grid, .pricing-grid, .dashboard-layout, .cv-grid, .sim-screen, .footer-grid, .folders-grid {
+        grid-template-columns: 1fr;
+      }
+      .nav-links {
+        display: none;
+      }
+      .hero h1 {
+        font-size: 2.3rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- =========================================================
+       1. BARRA DE NAVEGACIÓN SUPERIOR (CON LOGO DE GATO)
+       ========================================================= -->
+  <header>
+    <div class="container nav-wrapper">
+      <a href="#" class="brand" onclick="showLanding()">
+        <img
+          src="logo-emplenia.jpg"
+          alt="Logo Gato Emplenia"
+          class="brand-logo-img"
+          onerror="this.style.display='none'; document.getElementById('emplenia-cat-svg').style.display='block';"
+        />
+        <svg id="emplenia-cat-svg" style="display:none;" width="48" height="48" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M44 32C40 48 36 74 36 96C36 136 62 162 100 166C138 162 164 136 164 96C164 74 160 48 156 32C142 36 128 50 122 58C108 55 92 55 78 58C72 50 58 36 44 32Z" fill="#141414"/>
+          <path d="M100 48L91 74L84 68L78 86C66 86 52 94 46 108C48 134 68 154 100 158C132 154 152 134 154 108C148 94 134 86 122 86L116 68L109 74L100 48Z" fill="#FAF6EE"/>
+          <path d="M44 92C54 84 72 82 84 88C84 104 72 114 58 112C50 110 44 102 44 92Z" fill="#141414"/>
+          <path d="M156 92C146 84 128 82 116 88C116 104 128 114 142 112C150 110 156 102 156 92Z" fill="#141414"/>
+          <ellipse cx="69" cy="100" rx="11" ry="8" transform="rotate(8 69 100)" fill="#A8C838"/>
+          <ellipse cx="70" cy="100" rx="4.5" ry="6.5" fill="#141414"/>
+          <circle cx="67" cy="97" r="2.2" fill="#FFFFFF"/>
+          <ellipse cx="131" cy="100" rx="11" ry="8" transform="rotate(-8 131 100)" fill="#A8C838"/>
+          <ellipse cx="130" cy="100" rx="4.5" ry="6.5" fill="#141414"/>
+          <circle cx="127" cy="97" r="2.2" fill="#FFFFFF"/>
+          <path d="M100 84C94 84 90 96 87 114C85 123 91 129 97 131V140C91 143 84 144 79 142C84 147 93 147 100 143C107 147 116 147 121 142C116 144 109 143 103 140V131C109 129 115 123 113 114C110 96 106 84 100 84Z" fill="#141414"/>
+          <path d="M90 151C95 153 105 153 110 151" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+          <path d="M74 126C54 122 34 123 18 128" stroke="#141414" stroke-width="3.2" stroke-linecap="round"/>
+          <path d="M75 131C54 131 34 136 16 145" stroke="#141414" stroke-width="3.2" stroke-linecap="round"/>
+          <path d="M77 136C58 140 40 150 26 163" stroke="#141414" stroke-width="3.2" stroke-linecap="round"/>
+          <path d="M80 140C65 148 52 160 44 174" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+          <path d="M126 126C146 122 166 123 182 128" stroke="#141414" stroke-width="3.2" stroke-linecap="round"/>
+          <path d="M125 131C146 131 166 136 184 145" stroke="#141414" stroke-width="3.2" stroke-linecap="round"/>
+          <path d="M123 136C142 140 160 150 174 163" stroke="#141414" stroke-width="3.2" stroke-linecap="round"/>
+          <path d="M120 140C135 148 148 160 156 174" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+        <div><span class="first-letter">E</span>mplenia</div>
+      </a>
+
+      <nav class="nav-links" id="landing-nav">
+        <a href="#como-funciona">¿Cómo funciona?</a>
+        <a href="#herramientas">Herramientas</a>
+        <a href="#comparativa">Comparativa</a>
+        <a href="#precios">Pago Único</a>
+        <a href="#contacto-footer">Contacto y Legal</a>
+      </nav>
+
+      <div class="nav-actions" id="nav-auth-buttons">
+        <button class="btn btn-outline" onclick="openApp('cv')">Iniciar Sesión</button>
+        <button class="btn btn-lime" onclick="openApp('cv')">Crear Cuenta Gratis</button>
+      </div>
+
+      <div class="nav-actions" id="nav-app-buttons" style="display: none;">
+        <span style="font-size: 0.9rem; font-weight: 600;">Bienvenido a tu Panel 👋</span>
+        <button class="btn btn-outline" onclick="showLanding()">Salir al Inicio</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       2. LANDING PAGE PÚBLICA (CAPTACIÓN Y CONVERSIÓN)
+       ========================================================= -->
+  <main id="landing-page">
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="badge">✨ Ecosistema Laboral Todo en Uno</span>
+          <h1>Tu trabajo hoy: Crea tu CV <span>formato ATS</span>, organiza tus documentos y domina tu entrevista con IA.</h1>
+          <p>La plataforma integral diseñada para estudiantes, recién egresados y profesionistas. Sin suscripciones mensuales forzosas ni pagos ocultos.</p>
+          
+          <div class="hero-cta-group">
+            <button class="btn btn-lime" onclick="openApp('cv')">🚀 Empieza gratis ahora</button>
+            <button class="btn btn-dark" onclick="openApp('simulador')">🎥 Probar Simulador IA</button>
+          </div>
+
+          <div class="hero-trust">
+            <span>✓ Pago único flexible (OXXO, Tarjeta, PayPal, Play Store)</span>
+            <span>✓ Expediente cifrado en la nube</span>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:16px;">
+            <strong>Diagnóstico Rápido de Empleabilidad</strong>
+            <span style="background:var(--lime-soft); color:#4A660E; padding:4px 10px; border-radius:8px; font-size:0.8rem; font-weight:700;">En vivo</span>
+          </div>
+
+          <div class="stat-box">
+            <div>
+              <div style="font-weight:700;">Compatibilidad Filtros ATS</div>
+              <small style="color:var(--text-muted);">Estructura limpia legible por reclutadores</small>
+            </div>
+            <span style="font-size:1.3rem; font-weight:800; color:#5A820E;">96%</span>
+          </div>
+
+          <div class="stat-box">
+            <div>
+              <div style="font-weight:700;">Expediente Digital en Nube</div>
+              <small style="color:var(--text-muted);">Constancias, título e INE listos en 1 clic</small>
+            </div>
+            <span style="font-size:1.2rem;">📁 Listo</span>
+          </div>
+
+          <div class="stat-box">
+            <div>
+              <div style="font-weight:700;">Simulador Entrevista IA</div>
+              <small style="color:var(--text-muted);">Análisis de claridad, tono y método STAR</small>
+            </div>
+            <span style="font-size:1.2rem;">🎙️ Activo</span>
+          </div>
+
+          <button class="btn btn-lime" style="width:100%; margin-top:8px;" onclick="openApp('cv')">
+            Abrir mi Panel de Trabajo →
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROBLEMA VS SOLUCIÓN -->
+    <section id="como-funciona" style="background: var(--bg-cream-dark);">
+      <div class="container">
+        <div class="section-header">
+          <h2>¿Por qué no te llaman a entrevista?</h2>
+          <p>Hasta el <strong>75% de los currículums</strong> son descartados automáticamente por sistemas ATS antes de que un reclutador humano los lea.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <div class="card" style="border-left: 5px solid #D9534F;">
+            <h3>❌ El proceso tradicional fragmentado</h3>
+            <ul class="feature-list" style="margin-bottom:0;">
+              <li>• Plantillas saturadas que los robots de RH no pueden leer.</li>
+              <li>• Documentos regados entre WhatsApp, correo y USB.</li>
+              <li>• Nervios y falta de práctica en videoentrevistas reales.</li>
+              <li>• Plataformas que te cobran suscripciones mensuales caras.</li>
+            </ul>
+          </div>
+
+          <div class="card" style="border-left: 5px solid var(--lime);">
+            <h3>✅ La solución integral Emplenia</h3>
+            <ul class="feature-list" style="margin-bottom:0;">
+              <li>• CV redactado con palabras clave y puntaje ATS verificado.</li>
+              <li>• Expediente digital en carpetas listas para enviar en ZIP.</li>
+              <li>• Entrenamiento por videollamada con IA y feedback real.</li>
+              <li>• <strong>Pago único accesible</strong> sin cargos sorpresa.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LOS 3 PILARES FUNCIONALES -->
+    <section id="herramientas">
+      <div class="container">
+        <div class="section-header">
+          <h2>Todo tu proceso laboral en un solo ecosistema</h2>
+          <p>Haz clic en cualquier herramienta para probar su funcionamiento directamente dentro de la plataforma.</p>
+        </div>
+
+        <div class="pillars-grid">
+          <div class="card">
+            <div class="icon-circle">📄</div>
+            <h3>1. Creador de CV ATS</h3>
+            <p>Editor guiado paso a paso con asistente de redacción y medidor de compatibilidad en tiempo real para superar los filtros corporativos.</p>
+            <button class="btn btn-outline" style="width:100%;" onclick="openApp('cv')">Probar Editor de CV</button>
+          </div>
+
+          <div class="card">
+            <div class="icon-circle">🗂️</div>
+            <h3>2. Expediente en la Nube</h3>
+            <p>Organiza tu identificación, título, constancias y cartas de recomendación en carpetas seguras y descárgalas en un paquete listo para RH.</p>
+            <button class="btn btn-outline" style="width:100%;" onclick="openApp('expediente')">Abrir Mis Carpetas</button>
+          </div>
+
+          <div class="card">
+            <div class="icon-circle">🎥</div>
+            <h3>3. Simulador con IA</h3>
+            <p>Practica entrevistas por videollamada según tu carrera o puesto. Recibe retroalimentación inmediata sobre seguridad, ritmo y estructura.</p>
+            <button class="btn btn-outline" style="width:100%;" onclick="openApp('simulador')">Iniciar Simulación</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TABLA COMPARATIVA -->
+    <section id="comparativa" style="background: var(--bg-cream-dark);">
+      <div class="container">
+        <div class="section-header">
+          <h2>Emplenia vs. Otras Plataformas</h2>
+          <p>Diseñado pensando en tu economía mientras buscas empleo o das el salto profesional.</p>
+        </div>
+
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Característica</th>
+                <th class="highlight-col">Emplenia ("Tu trabajo hoy")</th>
+                <th>Canva</th>
+                <th>Resume.io / Zety</th>
+                <th>Simuladores Aislados</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Optimización para filtros ATS</strong></td>
+                <td class="highlight-col">✅ Garantizada + Escáner</td>
+                <td>⚠️ Baja (gráficos rompen lectura)</td>
+                <td>✅ Sí</td>
+                <td>❌ No incluye CV</td>
+              </tr>
+              <tr>
+                <td><strong>Expediente Digital en Carpetas</strong></td>
+                <td class="highlight-col">✅ Incluido en la nube</td>
+                <td>❌ No</td>
+                <td>❌ No</td>
+                <td>❌ No</td>
+              </tr>
+              <tr>
+                <td><strong>Simulador Videoentrevistas IA</strong></td>
+                <td class="highlight-col">✅ Integrado con cámara/voz</td>
+                <td>❌ No</td>
+                <td>❌ No</td>
+                <td>✅ Sí (por separado)</td>
+              </tr>
+              <tr>
+                <td><strong>Modelo de Cobro</strong></td>
+                <td class="highlight-col">💚 Pago Único (Sin suscripción)</td>
+                <td>Suscripción mensual</td>
+                <td>Suscripción recurrente</td>
+                <td>Suscripción mensual</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRECIOS (PAY-PER-ACCESS) -->
+    <section id="precios">
+      <div class="container">
+        <div class="section-header">
+          <h2>Transparente y sin suscripciones forzosas</h2>
+          <p>Paga de forma fácil con Tarjeta, OXXO en efectivo, PayPal, Google Play Store o Transferencia.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <div class="price-card">
+            <h3>Acceso Inicial</h3>
+            <p style="color:var(--text-muted);">Ideal para conocer la plataforma y evaluar tu CV actual.</p>
+            <div class="price-amount">$0 MXN <span>/ gratis</span></div>
+            <ul class="feature-list">
+              <li>✅ Creación de 1 CV en formato ATS</li>
+              <li>✅ Diagnóstico básico de palabras clave</li>
+              <li>✅ 1 carpeta de expediente digital (50 MB)</li>
+              <li>✅ 1 sesión de prueba en el Simulador IA</li>
+            </ul>
+            <button class="btn btn-outline" style="width:100%;" onclick="openApp('cv')">Crear Cuenta Gratuita</button>
+          </div>
+
+          <div class="price-card featured">
+            <span class="popular-tag">PAGO ÚNICO • SIN RENOVACIÓN</span>
+            <h3>Pase Premium Emplenia</h3>
+            <p style="color:var(--text-muted);">Todo lo que necesitas hasta conseguir tu empleo.</p>
+            <div class="price-amount">$249 MXN <span>/ pago único</span></div>
+            <ul class="feature-list">
+              <li>✅ <strong>CVs ilimitados</strong> optimizados para ATS (PDF y Word)</li>
+              <li>✅ <strong>Asistente IA</strong> para redactar logros y perfil</li>
+              <li>✅ <strong>Expediente completo en la nube</strong> (carpetas ilimitadas)</li>
+              <li>✅ <strong>10 sesiones completas</strong> de videoentrevista con IA</li>
+            </ul>
+            <button class="btn btn-lime" style="width:100%;" onclick="openCheckoutModal()">Elegir Método de Pago ($249 MXN)</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       3. DASHBOARD / WEB APP FUNCIONAL
+       ========================================================= -->
+  <section id="app-dashboard">
+    <div class="container dashboard-layout">
+      <aside class="sidebar">
+        <div class="user-status-pill">
+          <div style="font-size: 0.78rem; color: var(--text-muted); font-weight: 700;">PLAN ACTUAL</div>
+          <div id="plan-badge-text" style="font-weight: 800; font-size: 1rem; margin: 4px 0;">Acceso Inicial (Gratis)</div>
+          <button class="btn btn-lime" style="width:100%; padding:8px; font-size:0.82rem; margin-top:6px;" onclick="openCheckoutModal()">
+            Desbloquear Pase $249
+          </button>
+        </div>
+
+        <button class="tab-btn active" id="btn-tab-cv" onclick="switchTab('cv')">📄 Creador CV ATS</button>
+        <button class="tab-btn" id="btn-tab-expediente" onclick="switchTab('expediente')">🗂️ Expediente Digital</button>
+        <button class="tab-btn" id="btn-tab-simulador" onclick="switchTab('simulador')">🎥 Simulador IA</button>
+      </aside>
+
+      <div>
+        <!-- MÓDULO 1: EDITOR DE CV ATS -->
+        <div class="module-panel active" id="panel-cv">
+          <h2>Editor de Currículum Formato ATS</h2>
+          <p style="color: var(--text-muted);">Completa tus datos y revisa en tiempo real tu puntaje de lectura para filtros de Recursos Humanos.</p>
+
+          <div class="cv-grid">
+            <div>
+              <div class="form-group">
+                <label>Nombre completo</label>
+                <input type="text" id="cv-name" value="Carolina López" oninput="updateCVPreview()">
+              </div>
+              <div class="form-group">
+                <label>Puesto objetivo / Carrera</label>
+                <input type="text" id="cv-role" value="Ingeniería en Gestión Empresarial" oninput="updateCVPreview()">
+              </div>
+              <div class="form-group">
+                <label>Correo y Teléfono</label>
+                <input type="text" id="cv-contact" value="contacto@emplenia.mx | Nogales, Sonora" oninput="updateCVPreview()">
+              </div>
+              <div class="form-group">
+                <label>Perfil profesional y logros clave</label>
+                <textarea rows="4" id="cv-summary" oninput="updateCVPreview()">Profesionista enfocada en optimización de procesos, gestión administrativa, control de calidad y desarrollo de proyectos estratégicos orientados a resultados medibles.</textarea>
+              </div>
+              <button class="btn btn-lime" style="width:100%;" onclick="window.print()">⬇️ Imprimir / Guardar en PDF</button>
+            </div>
+
+            <div>
+              <div class="ats-meter">
+                <div style="display:flex; justify-content:space-between; font-weight:700; font-size:0.9rem;">
+                  <span>Puntaje de Compatibilidad ATS</span>
+                  <span id="ats-score-label" style="color:#4A660E;">88 / 100</span>
+                </div>
+                <div class="progress-bar">
+                  <div class="progress-fill" id="ats-progress-fill" style="width: 88%;"></div>
+                </div>
+              </div>
+
+              <div class="cv-preview-paper">
+                <h3 id="prev-name" style="font-size:1.3rem; border-bottom:2px solid #141414; padding-bottom:6px; margin-bottom:6px;">Carolina López</h3>
+                <div id="prev-role" style="font-weight:700; color:#4A660E; margin-bottom:4px;">Ingeniería en Gestión Empresarial</div>
+                <div id="prev-contact" style="font-size:0.82rem; color:#525252; margin-bottom:14px;">contacto@emplenia.mx | Nogales, Sonora</div>
+                <strong style="display:block; font-size:0.85rem; text-transform:uppercase; margin-bottom:4px;">Resumen Profesional</strong>
+                <p id="prev-summary" style="color:#222; line-height:1.5;">Profesionista enfocada en optimización de procesos, gestión administrativa, control de calidad y desarrollo de proyectos estratégicos orientados a resultados medibles.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- MÓDULO 2: EXPEDIENTE DIGITAL -->
+        <div class="module-panel" id="panel-expediente">
+          <h2>Expediente Digital en la Nube</h2>
+          <p style="color: var(--text-muted);">Organiza tus documentos oficiales por categoría para enviarlos listos a cualquier vacante.</p>
+
+          <div class="folders-grid">
+            <div class="folder-card selected" onclick="selectFolder(this, 'Identificación y Fiscales')">
+              <strong>🪪 Identificación y Fiscales</strong>
+              <p style="font-size:0.82rem; color:var(--text-muted); margin-top:4px;">INE, CURP, Constancia Fiscal, NSS</p>
+            </div>
+            <div class="folder-card" onclick="selectFolder(this, 'Formación Académica')">
+              <strong>🎓 Formación Académica</strong>
+              <p style="font-size:0.82rem; color:var(--text-muted); margin-top:4px;">Kárdex, Constancia de Estudios, Título</p>
+            </div>
+            <div class="folder-card" onclick="selectFolder(this, 'Certificaciones y Cartas')">
+              <strong>🏅 Certificaciones y Cartas</strong>
+              <p style="font-size:0.82rem; color:var(--text-muted); margin-top:4px;">Diplomas, Cursos, Recomendaciones</p>
+            </div>
+          </div>
+
+          <div class="dropzone">
+            <p style="font-weight:700; margin-bottom:8px;">Carpeta activa: <span id="active-folder-name">Identificación y Fiscales</span></p>
+            <input type="file" id="file-upload-input" style="display:none;" onchange="handleFileUpload(event)">
+            <button class="btn btn-dark" onclick="document.getElementById('file-upload-input').click()">+ Subir Documento PDF / Imagen</button>
+          </div>
+
+          <div id="files-list">
+            <div class="file-item">
+              <span>📄 CURP_Actualizada_2026.pdf</span>
+              <span style="font-size:0.82rem; color:#4A660E; font-weight:700;">Verificado ✓</span>
+            </div>
+            <div class="file-item">
+              <span>📄 Constancia_Situacion_Fiscal.pdf</span>
+              <span style="font-size:0.82rem; color:#4A660E; font-weight:700;">Verificado ✓</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- MÓDULO 3: SIMULADOR DE ENTREVISTA IA -->
+        <div class="module-panel" id="panel-simulador">
+          <h2>Simulador de Videoentrevista con IA</h2>
+          <p style="color: var(--text-muted);">Practica tus respuestas ante cámara y obtén sugerencias basadas en el método STAR.</p>
+
+          <div class="sim-screen">
+            <div class="video-box">
+              <video id="webcam" autoplay playsinline style="display:none;"></video>
+              <div id="camera-placeholder" style="text-align:center; padding:16px;">
+                <div style="font-size:2rem; margin-bottom:8px;">📷</div>
+                <p style="font-size:0.88rem; color:#CCCCCC; margin-bottom:12px;">Activa tu cámara para simular una entrevista real</p>
+                <button class="btn btn-lime" onclick="startCamera()">Encender Cámara</button>
+              </div>
+            </div>
+
+            <div>
+              <div class="ai-question-box">
+                <small style="color:var(--lime); font-weight:700;">PREGUNTA DEL RECLUTADOR IA</small>
+                <p id="ai-question-text" style="margin-top:6px; font-size:0.98rem;">"Cuéntame sobre algún proyecto o situación en la que tuviste que organizar varias tareas bajo presión. ¿Cómo lo resolviste?"</p>
+              </div>
+              <button class="btn btn-lime" style="width:100%; margin-bottom:10px;" onclick="nextInterviewQuestion()">Siguiente Pregunta →</button>
+              <p style="font-size:0.82rem; color:#BDBDBD;">Tip STAR: Describe la <strong>S</strong>ituación, tu <strong>T</strong>area, la <strong>A</strong>cción que tomaste y el <strong>R</strong>esultado obtenido.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       4. FOOTER COMPLETO
+       ========================================================= -->
+  <footer id="contacto-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <span class="footer-title">Emplenia — Tu trabajo hoy</span>
+          <p style="font-size:0.88rem; line-height:1.7;">Ecosistema laboral creado para impulsar el talento joven y profesional con herramientas claras, sin suscripciones ocultas.</p>
+        </div>
+
+        <div>
+          <span class="footer-title">Herramientas</span>
+          <ul class="footer-list">
+            <li><a href="#herramientas" onclick="openApp('cv')">Creador de CV ATS</a></li>
+            <li><a href="#herramientas" onclick="openApp('expediente')">Expediente en la Nube</a></li>
+            <li><a href="#herramientas" onclick="openApp('simulador')">Simulador de Entrevistas IA</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <span class="footer-title">Legal</span>
+          <ul class="footer-list">
+            <li><a href="#contacto-footer" onclick="openLegalModal('privacidad')">Aviso de Privacidad</a></li>
+            <li><a href="#contacto-footer" onclick="openLegalModal('terminos')">Términos y Condiciones</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <span class="footer-title">Contacto</span>
+          <ul class="footer-list">
+            <li>Instagram: @emplenia.mx</li>
+            <li>Soporte: soporte@emplenia.mx</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="payment-badges-strip">
+        <span style="font-size:0.85rem; font-weight:700;">Métodos de pago aceptados:</span>
+        <div class="payment-pills">
+          <span class="pay-pill">💳 Tarjeta Débito / Crédito</span>
+          <span class="pay-pill">🏪 OXXO Pay</span>
+          <span class="pay-pill">🅿️ PayPal</span>
+          <span class="pay-pill">▶️ Google Play</span>
+          <span class="pay-pill">🏦 Transferencia SPEI</span>
+        </div>
+      </div>
+
+      <p style="text-align:center; font-size:0.82rem; color:#8E8E8E; margin-top:24px;">
+        © 2026 Emplenia. Todos los derechos reservados.
+      </p>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       5. WIDGETS FLOTANTES DE ASISTENTE Y WHATSAPP
+       ========================================================= -->
+  <div class="floating-widgets">
+    <div class="chat-box-widget" id="chat-widget">
+      <div class="chat-header">
+        <span>🐾 Asistente Emplenia</span>
+        <button style="background:none; color:#FFF; font-size:1rem;" onclick="toggleChat()">✕</button>
+      </div>
+      <div class="chat-messages" id="chat-messages">
+        <div class="msg-bot">¡Hola! Soy el asistente de Emplenia. ¿Tienes dudas sobre cómo armar tu CV ATS o sobre el Pase Único?</div>
+      </div>
+      <div class="chat-input-area">
+        <input type="text" id="chat-input" placeholder="Escribe tu duda..." onkeypress="if(event.key==='Enter') sendChatMessage()">
+        <button class="btn btn-lime" style="border-radius:0; padding:10px 14px;" onclick="sendChatMessage()">Enviar</button>
+      </div>
+    </div>
+
+    <div class="float-btn-row">
+      <button class="chat-toggle-btn" onclick="toggleChat()">💬 Ayuda rápida</button>
+      <a href="https://wa.me/5210000000000?text=Hola%20Emplenia,%20quiero%20informaci%C3%B3n%20sobre%20mi%20CV%20ATS" target="_blank" rel="noopener" class="whatsapp-float">
+        📲 WhatsApp
+      </a>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       6. MODALES (PAGO Y LEGAL)
+       ========================================================= -->
+  <div class="modal-backdrop" id="checkout-modal">
+    <div class="modal-box">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+        <h3>Pase Premium Emplenia</h3>
+        <button style="background:none; font-size:1.2rem;" onclick="closeModal('checkout-modal')">✕</button>
+      </div>
+      <p style="font-size:0.9rem; color:var(--text-muted);">Pago único de <strong>$249 MXN</strong>. Sin cargos recurrentes.</p>
+
+      <div class="payment-methods-grid">
+        <button class="pm-option selected" onclick="selectPayMethod(this, 'Tarjeta de Crédito o Débito: Activación inmediata con Visa, Mastercard o Amex.')">💳 Tarjeta</button>
+        <button class="pm-option" onclick="selectPayMethod(this, 'OXXO Pay: Genera tu ficha de pago en efectivo y actívalo en cualquier tienda OXXO.')">🏪 OXXO</button>
+        <button class="pm-option" onclick="selectPayMethod(this, 'PayPal: Paga protegido con tu cuenta o saldo PayPal.')">🅿️ PayPal</button>
+        <button class="pm-option" onclick="selectPayMethod(this, 'Transferencia SPEI: Transferencia directa sin comisiones con acreditación rápida.')">🏦 SPEI</button>
+      </div>
+
+      <div class="pm-details-box" id="pm-details-text">
+        Tarjeta de Crédito o Débito: Activación inmediata con Visa, Mastercard o Amex.
+      </div>
+
+      <button class="btn btn-lime" style="width:100%;" onclick="activatePremiumDemo()">Confirmar y Activar Pase ($249 MXN)</button>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="legal-modal">
+    <div class="modal-box">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+        <h3 id="legal-modal-title">Aviso Legal</h3>
+        <button style="background:none; font-size:1.2rem;" onclick="closeModal('legal-modal')">✕</button>
+      </div>
+      <p id="legal-modal-body" style="font-size:0.9rem; color:var(--text-muted); line-height:1.6;"></p>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       7. SCRIPTS DE NAVEGACIÓN, HERRAMIENTAS Y ANALÍTICA
+       ========================================================= -->
+  <script>
+    function openApp(tabName) {
+      document.getElementById('landing-page').style.display = 'none';
+      document.getElementById('landing-nav').style.display = 'none';
+      document.getElementById('nav-auth-buttons').style.display = 'none';
+      document.getElementById('nav-app-buttons').style.display = 'flex';
+      document.getElementById('app-dashboard').style.display = 'block';
+      switchTab(tabName);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+
+      if (typeof gtag === 'function') {
+        gtag('event', 'abrir_panel', { modulo: tabName });
+      }
+    }
+
+    function showLanding() {
+      document.getElementById('app-dashboard').style.display = 'none';
+      document.getElementById('landing-page').style.display = 'block';
+      document.getElementById('landing-nav').style.display = 'flex';
+      document.getElementById('nav-auth-buttons').style.display = 'flex';
+      document.getElementById('nav-app-buttons').style.display = 'none';
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function switchTab(tabName) {
+      document.querySelectorAll('.module-panel').forEach(p => p.classList.remove('active'));
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      document.getElementById('panel-' + tabName).classList.add('active');
+      document.getElementById('btn-tab-' + tabName).classList.add('active');
+    }
+
+    function updateCVPreview() {
+      const name = document.getElementById('cv-name').value || 'Tu Nombre';
+      const role = document.getElementById('cv-role').value || 'Puesto Objetivo';
+      const contact = document.getElementById('cv-contact').value || 'correo@ejemplo.com';
+      const summary = document.getElementById('cv-summary').value || '';
+
+      document.getElementById('prev-name').textContent = name;
+      document.getElementById('prev-role').textContent = role;
+      document.getElementById('prev-contact').textContent = contact;
+      document.getElementById('prev-summary').textContent = summary;
+
+      const score = Math.min(98, 60 + Math.floor(summary.length / 6));
+      document.getElementById('ats-score-label').textContent = score + ' / 100';
+      document.getElementById('ats-progress-fill').style.width = score + '%';
+    }
+
+    function selectFolder(el, folderName) {
+      document.querySelectorAll('.folder-card').forEach(c => c.classList.remove('selected'));
+      el.classList.add('selected');
+      document.getElementById('active-folder-name').textContent = folderName;
+    }
+
+    function handleFileUpload(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const list = document.getElementById('files-list');
+      const item = document.createElement('div');
+      item.className = 'file-item';
+      item.innerHTML = `<span>📄 ${file.name}</span><span style="font-size:0.82rem; color:#4A660E; font-weight:700;">Subido ✓</span>`;
+      list.prepend(item);
+    }
+
+    const interviewQuestions = [
+      "Cuéntame sobre algún proyecto o situación en la que tuviste que organizar varias tareas bajo presión. ¿Cómo lo resolviste?",
+      "¿Cuál consideras que es tu mayor fortaleza profesional y cómo la has aplicado en tus estudios o trabajos anteriores?",
+      "Describe un momento en el que trabajaste en equipo y hubo un desacuerdo. ¿Cómo ayudaste a llegar a una solución?",
+      "¿Por qué te interesa este puesto y qué valor puedes aportar desde tu primera semana?"
+    ];
+    let currentQ = 0;
+
+    function nextInterviewQuestion() {
+      currentQ = (currentQ + 1) % interviewQuestions.length;
+      document.getElementById('ai-question-text').textContent = `"${interviewQuestions[currentQ]}"`;
+    }
+
+    async function startCamera() {
+      try {
+        const stream = await navigator.mediaDevices.getUserMedia({ video: true, audio: false });
+        const video = document.getElementById('webcam');
+        video.srcObject = stream;
+        video.style.display = 'block';
+        document.getElementById('camera-placeholder').style.display = 'none';
+      } catch (err) {
+        alert('No se pudo acceder a la cámara. Revisa los permisos de tu navegador.');
+      }
+    }
+
+    function openCheckoutModal() {
+      document.getElementById('checkout-modal').style.display = 'flex';
+      if (typeof gtag === 'function') {
+        gtag('event', 'begin_checkout', { value: 249, currency: 'MXN' });
+      }
+    }
+
+    function selectPayMethod(btn, description) {
+      document.querySelectorAll('.pm-option').forEach(o => o.classList.remove('selected'));
+      btn.classList.add('selected');
+      document.getElementById('pm-details-text').textContent = description;
+    }
+
+    function activatePremiumDemo() {
+      document.getElementById('plan-badge-text').textContent = 'Pase Premium Activo ✨';
+      closeModal('checkout-modal');
+      openApp('cv');
+    }
+
+    function openLegalModal(type) {
+      const title = document.getElementById('legal-modal-title');
+      const body = document.getElementById('legal-modal-body');
+      if (type === 'privacidad') {
+        title.textContent = 'Aviso de Privacidad';
+        body.textContent = 'En Emplenia protegemos tus datos personales y documentos laborales. La información ingresada en tu CV y expediente digital se utiliza exclusivamente para brindarte las herramientas de empleabilidad dentro de la plataforma.';
+      } else {
+        title.textContent = 'Términos y Condiciones';
+        body.textContent = 'El Pase Premium de Emplenia funciona bajo modalidad de pago único sin renovaciones automáticas ni cargos recurrentes.';
+      }
+      document.getElementById('legal-modal').style.display = 'flex';
+    }
+
+    function closeModal(id) {
+      document.getElementById(id).style.display = 'none';
+    }
+
+    function toggleChat() {
+      const chat = document.getElementById('chat-widget');
+      chat.style.display = chat.style.display === 'block' ? 'none' : 'block';
+    }
+
+    function sendChatMessage() {
+      const input = document.getElementById('chat-input');
+      const text = input.value.trim();
+      if (!text) return;
+
+      const box = document.getElementById('chat-messages');
+      const userMsg = document.createElement('div');
+      userMsg.className = 'msg-user';
+      userMsg.textContent = text;
+      box.appendChild(userMsg);
+      input.value = '';
+
+      setTimeout(() => {
+        const botMsg = document.createElement('div');
+        botMsg.className = 'msg-bot';
+        botMsg.textContent = 'Puedes probar gratis el Editor de CV ATS, el Expediente Digital y el Simulador IA haciendo clic en "Empieza gratis ahora".';
+        box.appendChild(botMsg);
+        box.scrollTop = box.scrollHeight;
+      }, 400);
+    }
+  </script>
+</body>
+</html>
